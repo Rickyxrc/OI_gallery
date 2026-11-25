@@ -1,8 +1,8 @@
 #import "../../../lib.typ": *
 
-#let contest-id = "UESTC_XCPC_Fun_2026"
-#let problem-id = "e"
-#let title = "星际导演"
+#let contest-id = "UESTC_XCPC_Fun_2026_Round1"
+#let problem-id = "b"
+#let title = "十二平均律"
 
 #let statement = include problem-id + ".prob.typ"
 #let solution = include problem-id + ".sol.typ"

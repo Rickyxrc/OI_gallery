@@ -1,6 +1,6 @@
 #import "../../../lib.typ": *
 
-#let contest-id = "UESTC_XCPC_Fun_2026"
+#let contest-id = "UESTC_XCPC_Fun_2026_Round1"
 #let problem-id = "c"
 #let title = "魔法"
 
