@@ -1,4 +1,4 @@
-#import "../../../lib.typ": section
+#import "../../../lib.typ": section, samples
 
 === 题目描述
 
@@ -53,47 +53,11 @@
 
 === 样例
 
-==== 1.in / 1.out
-
-```
-20
-A#
-G D A# A G A# A G F# A D
-G D A D A# A G A D
-```
-
-```
-VI III I VII VI I VII VI #V VII III
-VI III VII III I VII VI VII III
-```
-
-==== 2.in / 2.out
-
-```
-21
-A#
-F D F D C A# A# A# D F
-G G G F D A# D# D D# G F
-```
-
-```
-V III V III II I I I III V
-VI VI VI V III I IV III IV VI V
-```
-
-==== 3.in / 3.out
-
-```
-24
-A
-C# E F# E C# B B B A B E C#
-C# E F# E C# D D D C# D F# G#
-```
-
-```
-III V VI V III II II II I II V III
-III V VI V III IV IV IV III IV VI VII
-```
+#samples(
+  ("20\nA#\nG D A# A G A# A G F# A D\nG D A D A# A G A D", "VI III I VII VI I VII VI #V VII III\nVI III VII III I VII VI VII III", "1.in / 1.out"),
+  ("21\nA#\nF D F D C A# A# A# D F\nG G G F D A# D# D D# G F", "V III V III II I I I III V\nVI VI VI V III I IV III IV VI V", "2.in / 2.out"),
+  ("24\nA\nC# E F# E C# B B B A B E C#\nC# E F# E C# D D D C# D F# G#", "III V VI V III II II II I II V III\nIII V VI V III IV IV IV III IV VI VII", "3.in / 3.out"),
+)
 
 === 注释
 

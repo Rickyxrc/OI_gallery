@@ -1,4 +1,4 @@
-#import "../../../lib.typ": section
+#import "../../../lib.typ": section, samples
 
 === 题目描述
 
@@ -39,19 +39,8 @@ S_N
 
 === 样例
 
-==== 1.in / 1.out
-
-```
-3 3
-abc
-abd
-bac
-```
-
-```
-2
-```
-
+#samples(
+  ("3 3\nabc\nabd\nbac", "2", "1.in / 1.out", [
 - $S_1 =$ `abc` 与 $S_2 =$ `abd` 的汉明距离为 $1$。
 
 - $S_1 =$ `abc` 与 $S_3 =$ `bac` 的汉明距离为 $2$。
@@ -59,24 +48,8 @@ bac
 - $S_2 =$ `abd` 与 $S_3 =$ `bac` 的汉明距离为 $3$。
 
 因此，满足条件的整数对为 $(i, j) = (1, 2)$、$(1, 3)$ 共 $2$ 个，所以输出 $2$。
-
-==== 2.in / 2.out
-
-```
-9 5
-aaaaa
-aaaaa
-aaaab
-aaaba
-aaabb
-aabaa
-aabab
-aabba
-aabbb
-```
-
-```
-31
-```
+]),
+  ("9 5\naaaaa\naaaaa\naaaab\naaaba\naaabb\naabaa\naabab\naabba\naabbb", "31", "2.in / 2.out"),
+)
 
 同一个字符串可能出现多次。

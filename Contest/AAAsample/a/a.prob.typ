@@ -1,4 +1,4 @@
-#import "../../../lib.typ": section
+#import "../../../lib.typ": section, samples
 
 === 题目描述
 给定两个整数 $a$ 和 $b$，输出它们的和。
@@ -11,8 +11,6 @@
 
 === 样例
 
-==== 1.in / 1.out
-
-#raw("1 2", block: true)
-
-#raw("3", block: true)
+#samples(
+  ("1 2", "3", "1.in / 1.out"),
+)

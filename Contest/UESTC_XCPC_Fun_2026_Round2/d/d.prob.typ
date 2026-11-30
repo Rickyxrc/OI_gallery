@@ -1,4 +1,4 @@
-#import "../../../lib.typ": section
+#import "../../../lib.typ": section, samples
 
 === 题目描述
 
@@ -42,41 +42,10 @@ Alice 和 Bob 想在工作时偷偷聊天。为了不被老板发现，他们决
 
 === 样例
 
-==== 第一次运行
-
-```
-alice
-2
-40 2 1
-abcdefghijklmnopqrstuvwxyzabcdefghijklmn
-hi
-40 2 1
-zyxwvutsrqponmlkjihgfedcbazyxwvutsrqponm
-ok
-```
-
-```
-zbcdefghijklmnopqrstuvwxyzabcdefghijklmn
-zyxwvutsrqponmlkjihgfedcbazyxwvutsrqpona
-```
-
-==== 第二次运行
-
-```
-bob
-2
-40 2
-abcdefghijklmnopqrstuvwxyzabcdefghijklmn
-zbcdefghijklmnopqrstuvwxyzabcdefghijklmn
-40 2
-zyxwvutsrqponmlkjihgfedcbazyxwvutsrqponm
-zyxwvutsrqponmlkjihgfedcbazyxwvutsrqpona
-```
-
-```
-hi
-ok
-```
+#samples(
+  ("alice\n2\n40 2 1\nabcdefghijklmnopqrstuvwxyzabcdefghijklmn\nhi\n40 2 1\nzyxwvutsrqponmlkjihgfedcbazyxwvutsrqponm\nok", "zbcdefghijklmnopqrstuvwxyzabcdefghijklmn\nzyxwvutsrqponmlkjihgfedcbazyxwvutsrqpona", "第一次运行"),
+  ("bob\n2\n40 2\nabcdefghijklmnopqrstuvwxyzabcdefghijklmn\nzbcdefghijklmnopqrstuvwxyzabcdefghijklmn\n40 2\nzyxwvutsrqponmlkjihgfedcbazyxwvutsrqponm\nzyxwvutsrqponmlkjihgfedcbazyxwvutsrqpona", "hi\nok", "第二次运行"),
+)
 
 === 注释
 

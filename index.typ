@@ -12,6 +12,8 @@
 #import "Contest/CF1135/main.typ" as contest_cf1135
 #import "Contest/UESTC_XCPC_Fun_2026_Round2/main.typ" as contest_uestc_xcpc_fun_2026_round2
 
+#import "Contest/UESTC_XCPC_Fun_2026_Final/main.typ" as contest_uestc_xcpc_fun_2026_final
+
 #show: article
 #set document(title: "算法竞赛题解集")
 #outline(title: outline-title, depth: 2)
@@ -27,3 +29,5 @@
 #contest_uestc_xcpc_fun_2026_round1.contest()
 #contest_cf1135.contest()
 #contest_uestc_xcpc_fun_2026_round2.contest()
+
+#contest_uestc_xcpc_fun_2026_final.contest()
