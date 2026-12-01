@@ -1,5 +1,5 @@
 #import "../../../lib.typ": code-block
 
-TODO
+小模拟不讲不讲。
 
 #code-block(read("h.cpp"))
